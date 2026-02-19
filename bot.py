@@ -1,4 +1,8 @@
 import asyncio
+# Yeh do lines sabse upar honi chahiye, Pyrogram import hone se pehle!
+loop = asyncio.new_event_loop()
+asyncio.set_event_loop(loop)
+
 from pyrogram import Client, filters
 from pyrogram.types import InlineKeyboardMarkup, InlineKeyboardButton
 
@@ -32,7 +36,4 @@ async def auto_add_button(client, message):
 
 if __name__ == "__main__":
     print("Bot start ho gaya hai! Intezaar kar raha hoon nayi posts ka...")
-    # Yeh 2 lines naye Python error ko theek karne ke liye hain
-    loop = asyncio.new_event_loop()
-    asyncio.set_event_loop(loop)
     app.run()
