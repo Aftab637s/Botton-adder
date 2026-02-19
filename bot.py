@@ -1,11 +1,11 @@
 import asyncio
+# Yeh do lines ab sabse upar hain, no more errors!
+loop = asyncio.new_event_loop()
+asyncio.set_event_loop(loop)
+
 import urllib.request
 import json
 from pyrogram import Client, filters
-
-# Event loop fix for Heroku
-loop = asyncio.new_event_loop()
-asyncio.set_event_loop(loop)
 
 # Yahan apni details fill karein
 API_ID = 31492116  
@@ -33,18 +33,16 @@ async def auto_add_button(client, message):
                         {
                             "text": BUTTON_TEXT,
                             "url": BUTTON_URL,
-                            "style": "primary"  # <--- YAHI WO MAGIC HAI JISSE BLUE COLOR AAYEGA!
+                            "style": "primary"
                         }
                     ]
                 ]
             }
         }
         
-        # Request bhejne ka code
         data = json.dumps(payload).encode('utf-8')
         req = urllib.request.Request(url, data=data, headers={'Content-Type': 'application/json'})
         
-        # Non-blocking request
         await asyncio.to_thread(urllib.request.urlopen, req)
         
         print("Blue Button successfully added to a new post!")
