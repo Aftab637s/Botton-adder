@@ -1,10 +1,11 @@
+import asyncio
 from pyrogram import Client, filters
 from pyrogram.types import InlineKeyboardMarkup, InlineKeyboardButton
 
 # Yahan apni details fill karein
-API_ID = 31492116  # Apna API ID yahan dalein (sirf numbers hongi)
-API_HASH = "be3f66039951f8eebc4c609c66fb17a5" # Ise inverted commas (" ") ke andar hi rakhna
-BOT_TOKEN = "8030942691:AAHFe6sZX4-fqjeyuwKvkv7iNvxpd_QIX7Q" # Ise bhi inverted commas ke andar rakhna
+API_ID = 31492116  
+API_HASH = "be3f66039951f8eebc4c609c66fb17a5" 
+BOT_TOKEN = "8030942691:AAHFe6sZX4-fqjeyuwKvkv7iNvxpd_QIX7Q" 
 
 # Bot ka setup
 app = Client("AutoButtonBot", api_id=API_ID, api_hash=API_HASH, bot_token=BOT_TOKEN)
@@ -31,4 +32,7 @@ async def auto_add_button(client, message):
 
 if __name__ == "__main__":
     print("Bot start ho gaya hai! Intezaar kar raha hoon nayi posts ka...")
+    # Yeh 2 lines naye Python error ko theek karne ke liye hain
+    loop = asyncio.new_event_loop()
+    asyncio.set_event_loop(loop)
     app.run()
