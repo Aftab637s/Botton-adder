@@ -14,8 +14,8 @@ API_HASH = "be3f66039951f8eebc4c609c66fb17a5"
 BOT_TOKEN = "8030942691:AAHFe6sZX4-fqjeyuwKvkv7iNvxpd_QIX7Q" 
 BOT_USERNAME = "Forwordbotnewbot" 
 
-# Yahan Anime Girl ki photo ka link hai (Aap chahein toh is link ko badal bhi sakte hain)
-IMAGE_URL = "https://i.pinimg.com/736x/8b/16/7a/8b167af653c2399dd93b952a48740620.jpg"
+# Aapki pasand ki nayi photo ka link yahan daal diya gaya hai!
+IMAGE_URL = "https://i.ibb.co/TBwGd4Dw/upload.jpg"
 
 # Bot ka setup
 app = Client("AutoButtonBot", api_id=API_ID, api_hash=API_HASH, bot_token=BOT_TOKEN)
